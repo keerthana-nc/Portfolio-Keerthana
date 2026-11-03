@@ -225,6 +225,20 @@
 
       <div class="grid">
 
+        <article class="card filterable" data-tags="ds eval datapipe aws">
+          <p class="tags" data-tagchips="ds eval datapipe aws"></p>
+          <h3>Predictive maintenance MLOps pipeline</h3>
+          <p class="when">Nov 2026</p>
+          <p>An end-to-end MLOps pipeline that predicts machine failure from sensor data, served as a
+            Dockerized Amazon SageMaker endpoint. AWS Step Functions and Lambda watch incoming data for
+            drift, retrain the model, and promote it only if it beats the current champion.</p>
+          <p class="impact"><b>Impact</b> 0.99 ROC AUC and 0.89 F1 on 1,200 held-out records. When drift
+            hit, the automated champion-challenger retrain raised F1 from 0.91 to 0.96 and recall from
+            89.2% to 95.5%, with every run, artifact and promotion decision traceable for audit.</p>
+          <p class="tech"><b>Stack</b> Amazon SageMaker &middot; AWS Step Functions &middot; Lambda &middot; S3 &middot; DynamoDB &middot; XGBoost &middot; MLflow &middot; Docker &middot; Python</p>
+          <p class="cardlink"><a href="https://github.com/keerthana-nc/aws-mlops-predictive-maintenance">Repository</a></p>
+        </article>
+
         <article class="card filterable" data-tags="agentic llm eval azure">
           <p class="tags" data-tagchips="agentic llm eval azure"></p>
           <h3>Multi-agent travel planner</h3>
