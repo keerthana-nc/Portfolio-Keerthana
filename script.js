@@ -8,6 +8,7 @@ const LABELS = {
   cv: "Computer Vision",
   datapipe: "Data Pipelines",
   ds: "Data Science",
+  backend: "Backend & APIs",
   azure: "Azure",
   gcp: "Google Cloud",
   aws: "AWS",

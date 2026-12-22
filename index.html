@@ -103,6 +103,7 @@
           <button class="chip" data-filter="cv" aria-pressed="false">Computer Vision</button>
           <button class="chip" data-filter="datapipe" aria-pressed="false">Data Pipelines</button>
           <button class="chip" data-filter="ds" aria-pressed="false">Data Science</button>
+          <button class="chip" data-filter="backend" aria-pressed="false">Backend &amp; APIs</button>
         </div>
       </div>
       <div class="filtergroup">
@@ -119,6 +120,30 @@
     <!-- ── work ──────────────────────────────────── -->
     <section id="work" class="band">
       <h2>Work</h2>
+
+      <article class="entry filterable" data-tags="llm eval datapipe ds">
+        <div class="meta">
+          <p class="org">Sansrealm LLC</p>
+          <p class="when">Sep 2026 – Present &middot; Remote</p>
+          <p class="tags" data-tagchips="llm eval datapipe ds"></p>
+        </div>
+        <div class="body">
+          <h3>Machine Learning Engineer (Contract)</h3>
+          <ul class="points">
+            <li><b>Evaluation</b> Built a reproducible LLM evaluation and context-ranking pipeline in
+              Python, HuggingFace and Qdrant, scored across 1,200 cases.</li>
+            <li><b>Data pipelines</b> Engineered incremental ETL in Python and SQL with deduplication
+              and schema checks across 180k plus records, cutting dataset preparation time by 62
+              percent and eliminating stale records in downstream reporting.</li>
+            <li><b>Monitoring</b> Automated feature-drift checks, model-version tracking and
+              shadow-mode evaluation gates in scikit-learn, XGBoost and GitHub Actions, catching 88
+              percent of simulated drift and accuracy regressions before rollout.</li>
+            <li><b>Impact</b> Raised JSON schema compliance from 78 to 96.5 percent and reduced
+              hallucinations by 42 percent over the baseline.</li>
+          </ul>
+          <p class="tech">Python &middot; SQL &middot; HuggingFace &middot; Qdrant &middot; LLM evaluation &middot; context ranking &middot; ETL &middot; scikit-learn &middot; XGBoost &middot; drift monitoring &middot; model versioning &middot; GitHub Actions</p>
+        </div>
+      </article>
 
       <article class="entry filterable" data-tags="llm nlp eval datapipe gcp">
         <div class="meta">
@@ -224,6 +249,19 @@
       <h2>Projects</h2>
 
       <div class="grid">
+
+        <article class="card filterable" data-tags="backend">
+          <p class="tags" data-tagchips="backend"></p>
+          <h3>Task Engine</h3>
+          <p class="when">Dec 2026 &middot; current</p>
+          <p>A FastAPI backend service being built in phases, designed to take a repository URL and a
+            goal, validate the request and queue it as a task.</p>
+          <p class="impact"><b>So far</b> Phase one groundwork is in place: a tested health endpoint,
+            with ruff and strict mypy running as pre-commit hooks. The task submission endpoint is
+            next.</p>
+          <p class="tech"><b>Stack</b> Python &middot; FastAPI &middot; Pydantic &middot; pytest &middot; mypy &middot; ruff &middot; pre-commit</p>
+          <p class="cardlink"><a href="https://github.com/keerthana-nc/Task-Engine">Repository</a> <span class="wip">In progress</span></p>
+        </article>
 
         <article class="card filterable" data-tags="ds eval datapipe aws">
           <p class="tags" data-tagchips="ds eval datapipe aws"></p>
@@ -402,7 +440,7 @@
         </div>
         <div>
           <dt>Data</dt>
-          <dd>Kafka, Debezium, Airflow, dbt, Snowflake, PostgreSQL, Neo4j, FAISS, MinIO, Pandas, NumPy, SQL, ETL and CDC</dd>
+          <dd>Kafka, Debezium, Airflow, dbt, Snowflake, PostgreSQL, Neo4j, FAISS, Qdrant, MinIO, Pandas, NumPy, SQL, ETL and CDC</dd>
         </div>
         <div>
           <dt>Analysis</dt>
